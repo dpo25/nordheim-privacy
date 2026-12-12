@@ -1,69 +1,121 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="de">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nordheim – Datenschutzerklärung / Privacy Policy</title>
+<meta name="robots" content="index, follow">
+<title>NORDHEIM – Datenschutzerklärung / Privacy Policy</title>
 <style>
-body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:0 auto;padding:32px 20px;line-height:1.6;color:#1d1d1b;background:#faf8f3}
-h1{font-size:1.6rem}h2{font-size:1.2rem;margin-top:2rem}hr{margin:3rem 0;border:none;border-top:1px solid #d8d2c4}
-small{color:#666}
+  :root { --bg: #f6f3ec; --card: #ffffff; --text: #2b2a27; --muted: #6b665c; --accent: #8a5a2b; --line: #e3ddd0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1c1b19; --card: #262522; --text: #ece8df; --muted: #a8a293; --accent: #d9a066; --line: #3a3833; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+  header { text-align: center; padding: 16px 0 8px; }
+  header h1 { margin: 0; font-size: 1.9rem; letter-spacing: 0.08em; color: var(--accent); }
+  header p { margin: 4px 0 0; color: var(--muted); }
+  nav { text-align: center; margin: 12px 0 24px; }
+  nav a { display: inline-block; margin: 0 6px; padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; color: var(--text); text-decoration: none; background: var(--card); }
+  nav a:hover, nav a:focus { border-color: var(--accent); }
+  section.lang { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 8px 24px 24px; margin-bottom: 24px; }
+  h2 { font-size: 1.4rem; margin: 20px 0 8px; }
+  h3 { font-size: 1.05rem; margin: 22px 0 6px; color: var(--accent); }
+  .meta { color: var(--muted); font-size: 0.95rem; margin: 0 0 12px; }
+  .summary { border-left: 4px solid var(--accent); padding: 8px 14px; background: rgba(138, 90, 43, 0.08); border-radius: 0 8px 8px 0; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92em; }
+  a { color: var(--accent); }
+  ul { padding-left: 1.2em; }
+  footer { text-align: center; color: var(--muted); font-size: 0.85rem; }
 </style>
 </head>
 <body>
-<h1>Datenschutzerklärung – Nordheim – Wikingerdorf</h1>
-<small>Stand: 6. Dezember 2026</small>
+<main>
+  <header>
+    <h1>NORDHEIM</h1>
+    <p>Datenschutzerklärung · Privacy Policy</p>
+  </header>
+  <nav><a href="#de" hreflang="de">Deutsch</a><a href="#en" hreflang="en">English</a></nav>
 
-<h2>Verantwortlich</h2>
-<p>CodingDPO (Entwickler der App „Nordheim – Wikingerdorf“, Paketname <code>dev.nordheim.game</code>).<br>
-Kontakt: über ein Issue in diesem Repository: <a href="https://github.com/dpo25/nordheim-privacy/issues">github.com/dpo25/nordheim-privacy/issues</a></p>
+  <section class="lang" id="de" lang="de">
+    <h2>Datenschutzerklärung</h2>
+    <p class="meta">
+      <strong>Stand:</strong> 12. Dezember 2026<br>
+      <strong>App:</strong> NORDHEIM – Wikingerdorf (Android, Paketname <code>dev.nordheim.game</code>)<br>
+      <strong>Verantwortlich:</strong> CodingDPO, Kontakt: über ein Issue im Repository <a href="https://github.com/dpo25/nordheim-privacy/issues" rel="noopener">github.com/dpo25/nordheim-privacy/issues</a><br>
+      <strong>Website:</strong> <a href="https://dpo25.github.io/nordheim-privacy/" rel="noopener">dpo25.github.io/nordheim-privacy</a>
+    </p>
+    <h3>Kurzfassung</h3>
+    <p class="summary">NORDHEIM speichert deinen Spielstand nur auf deinem Gerät und benötigt kein Benutzerkonto. Wir selbst erhalten keine personenbezogenen Daten von dir. Seit Version 0.7 gibt es <strong>freiwillige</strong> Zusatzfunktionen: In-App-Käufe über Google Play (Haustiere, „Hugins Segen“) und <strong>freiwillige</strong> Belohnungsvideos über Google AdMob. Diese Funktionen nutzen Dienste von Google, die dafür Daten verarbeiten. Werbung erscheint nur, wenn du ausdrücklich „Video ansehen“ wählst; sie ist für alle Nutzer als kindgerichtet markiert und nicht personalisiert. Das Spiel ist ohne Kauf und ohne Werbung vollständig spielbar.</p>
+    <h3>1. Welche Daten verarbeitet die App?</h3>
+    <ul>
+      <li><strong>Spielstand und Einstellungen:</strong> Dein Spielfortschritt (z.&nbsp;B. Dorf, Inseln, Bewohner, Haustier, Statistiken) und deine Einstellungen werden ausschließlich lokal im privaten App-Speicher auf deinem Gerät abgelegt. Sie werden nicht an uns übermittelt.</li>
+      <li><strong>Käufe (Google Play Billing):</strong> Wenn du etwas kaufst, wickelt Google Play die Zahlung ab. Die App erhält von Google nur die Bestätigung des Kaufs (Produkt, Kaufzeitpunkt, Kauf-Token), um den Inhalt freizuschalten. Zahlungsdaten erhalten wir nicht. Es gilt die <a href="https://policies.google.com/privacy" rel="noopener">Datenschutzerklärung von Google</a>.</li>
+      <li><strong>Belohnungsvideos (Google AdMob):</strong> Nur wenn du ein Video ansehen möchtest, lädt die App eine Anzeige über Google AdMob. Dabei verarbeitet Google technische Daten wie IP-Adresse, Geräte- und App-Informationen und ggf. die Werbe-ID, um die Anzeige auszuliefern, Betrug zu verhindern und die Auslieferung zu messen. Alle Anzeigenanfragen sind als <strong>kindgerichtet</strong> und <strong>unter dem Einwilligungsalter</strong> markiert und auf die Inhaltsstufe „G“ (für alle) begrenzt; es findet <strong>keine personalisierte Werbung</strong> statt. Mehr dazu: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Wie Google Daten von Apps verwendet</a>.</li>
+      <li><strong>Erinnerungen deines Haustiers:</strong> Wenn du es erlaubst, plant die App lokale Benachrichtigungen (z.&nbsp;B. „Freya hat Hunger“). Diese werden auf deinem Gerät erzeugt; es werden dafür keine Daten übertragen. Du kannst sie im Spiel (Einstellungen → Haustier-Erinnerungen) oder in den Android-Einstellungen abschalten.</li>
+      <li><strong>Keine weiteren Daten:</strong> Die App erhebt keine Namen, E-Mail-Adressen, Standortdaten, Kontakte oder Fotos und enthält keine Analyse- oder Tracking-Werkzeuge.</li>
+    </ul>
+    <h3>2. Internetverbindung</h3>
+    <p>Die App benötigt die Berechtigung für Internetzugriff ausschließlich für Käufe über Google Play und für freiwillige Belohnungsvideos. Das Spiel selbst funktioniert vollständig offline.</p>
+    <h3>3. Rechtsgrundlagen</h3>
+    <p>Käufe: Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO). Belohnungsvideos: deine ausdrückliche Anforderung des Videos und unser berechtigtes Interesse an der Finanzierung des Spiels (Art. 6 Abs. 1 lit. f DSGVO); wo erforderlich, fragt die App über Googles Einwilligungsdialog nach deiner Zustimmung. Lokale Benachrichtigungen: deine Einwilligung (Android-Berechtigung).</p>
+    <h3>4. Android-Datensicherung (Backup)</h3>
+    <p>Android bietet eine eigene, systemweite Sicherungsfunktion. Wenn du diese aktiviert hast, kann Android den lokalen Spielstand in deine persönliche Gerätesicherung aufnehmen (z.&nbsp;B. bei Google Drive). Diese Sicherung führt Google im Rahmen deines Google-Kontos durch, nicht wir. Es gilt die <a href="https://policies.google.com/privacy" rel="noopener">Datenschutzerklärung von Google</a>.</p>
+    <h3>5. Google Play</h3>
+    <p>Beim Herunterladen und bei Käufen verarbeitet Google Daten gemäß den eigenen Datenschutzbestimmungen. Uns stellt Google in der Play Console lediglich zusammengefasste Statistiken und Kaufbestätigungen ohne Zahlungsdaten zur Verfügung.</p>
+    <h3>6. Löschen deiner Daten</h3>
+    <p>Spielstand und Einstellungen löschst du, indem du die App deinstallierst oder unter „Apps → NORDHEIM → Speicher“ die App-Daten löschst. Käufe bleiben deinem Google-Konto zugeordnet und lassen sich nach einer Neuinstallation über „Käufe wiederherstellen“ abrufen. Deine Werbe-ID kannst du in den Android-Einstellungen zurücksetzen oder löschen.</p>
+    <h3>7. Kinder</h3>
+    <p>NORDHEIM ist familienfreundlich. Wir erheben wissentlich keine personenbezogenen Daten von Kindern. Anzeigen werden kindgerecht und nicht personalisiert angefragt. Käufe sind durch die Kaufbestätigung von Google Play geschützt; Eltern können in Google Play eine Authentifizierung für Käufe einstellen.</p>
+    <h3>8. Deine Rechte</h3>
+    <p>Nach der DSGVO hast du u. a. das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde. Für Daten, die Google verarbeitet, wende dich an Google; bei Fragen helfen wir gern weiter.</p>
+    <h3>9. Änderungen</h3>
+    <p>Ändert sich die Datenverarbeitung, passen wir diese Datenschutzerklärung vorher an und ändern das Datum oben. Die aktuelle Fassung findest du immer unter <a href="https://dpo25.github.io/nordheim-privacy/" rel="noopener">dpo25.github.io/nordheim-privacy</a>.</p>
+    <h3>10. Kontakt</h3>
+    <p>Fragen zum Datenschutz: <a href="https://github.com/dpo25/nordheim-privacy/issues" rel="noopener">github.com/dpo25/nordheim-privacy/issues</a></p>
+  </section>
 
-<h2>Kurzfassung</h2>
-<p>Nordheim erhebt, speichert oder übermittelt <strong>keine personenbezogenen Daten</strong>. Das Spiel enthält keine Werbung, keine Analyse- oder Tracking-Werkzeuge, keine Konten und keine In-App-Käufe und benötigt keine Internetverbindung.</p>
+  <section class="lang" id="en" lang="en">
+    <h2>Privacy Policy</h2>
+    <p class="meta">
+      <strong>Effective date:</strong> December 12, 2026<br>
+      <strong>App:</strong> NORDHEIM – Viking Village (Android, package name <code>dev.nordheim.game</code>)<br>
+      <strong>Responsible:</strong> CodingDPO, contact: via an issue in the repository <a href="https://github.com/dpo25/nordheim-privacy/issues" rel="noopener">github.com/dpo25/nordheim-privacy/issues</a><br>
+      <strong>Website:</strong> <a href="https://dpo25.github.io/nordheim-privacy/" rel="noopener">dpo25.github.io/nordheim-privacy</a>
+    </p>
+    <h3>Summary</h3>
+    <p class="summary">NORDHEIM stores your progress only on your device and requires no user account. We do not receive any personal data from you. Since version 0.7 there are <strong>optional</strong> extras: in-app purchases via Google Play (pets, “Hugin’s Blessing”) and <strong>optional</strong> rewarded videos via Google AdMob. These features use Google services, which process data for that purpose. Ads only appear when you explicitly choose “Watch”; they are requested as child-directed and non-personalised for everyone. The game is fully playable without purchases or ads.</p>
+    <h3>1. What data does the app process?</h3>
+    <ul>
+      <li><strong>Game progress and settings:</strong> Your progress (e.g. village, islands, residents, pet, statistics) and your settings are stored only locally in the app’s private storage. They are not sent to us.</li>
+      <li><strong>Purchases (Google Play Billing):</strong> Google Play handles payment. The app only receives Google’s purchase confirmation (product, time, purchase token) to unlock the content. We never receive payment details. <a href="https://policies.google.com/privacy" rel="noopener">Google’s privacy policy</a> applies.</li>
+      <li><strong>Rewarded videos (Google AdMob):</strong> Only when you choose to watch a video does the app load an ad via Google AdMob. Google processes technical data such as IP address, device and app information and possibly the advertising ID to deliver the ad, prevent fraud and measure delivery. Every ad request is tagged as <strong>child-directed</strong> and <strong>under the age of consent</strong> and limited to content rating “G” (general audiences); <strong>no personalised advertising</strong> takes place. More: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from apps</a>.</li>
+      <li><strong>Pet reminders:</strong> If you allow it, the app schedules local notifications (e.g. “Freya is hungry”). They are created on your device; no data is transmitted. You can switch them off in the game (Settings → Pet reminders) or in Android settings.</li>
+      <li><strong>No other data:</strong> The app does not collect names, email addresses, location, contacts or photos and contains no analytics or tracking tools.</li>
+    </ul>
+    <h3>2. Internet connection</h3>
+    <p>The app uses the internet permission only for Google Play purchases and optional rewarded videos. The game itself works fully offline.</p>
+    <h3>3. Legal bases</h3>
+    <p>Purchases: performance of a contract (Art. 6(1)(b) GDPR). Rewarded videos: your explicit request for the video and our legitimate interest in funding the game (Art. 6(1)(f) GDPR); where required, the app asks for your consent via Google’s consent dialog. Local notifications: your consent (Android permission).</p>
+    <h3>4. Android backup</h3>
+    <p>Android offers its own system-wide backup. If enabled, Android may include the local save data in your personal device backup (e.g. Google Drive). Google performs this under your Google account, not us. <a href="https://policies.google.com/privacy" rel="noopener">Google’s privacy policy</a> applies.</p>
+    <h3>5. Google Play</h3>
+    <p>Google processes data for downloads and purchases under its own privacy policy. In the Play Console we only receive aggregated statistics and purchase confirmations without payment details.</p>
+    <h3>6. Deleting your data</h3>
+    <p>Delete progress and settings by uninstalling the app or clearing its data under “Apps → NORDHEIM → Storage”. Purchases stay linked to your Google account and can be retrieved after reinstalling via “Restore purchases”. You can reset or delete your advertising ID in Android settings.</p>
+    <h3>7. Children</h3>
+    <p>NORDHEIM is family-friendly. We do not knowingly collect personal data from children. Ads are requested in a child-safe, non-personalised way. Purchases are protected by Google Play’s purchase confirmation; parents can require authentication for purchases in Google Play.</p>
+    <h3>8. Your rights</h3>
+    <p>Under the GDPR you have the right of access, rectification, erasure, restriction, data portability and objection, and the right to lodge a complaint with a supervisory authority. For data processed by Google, please contact Google; we are happy to help with questions.</p>
+    <h3>9. Changes</h3>
+    <p>If data processing changes, we update this policy beforehand and change the date above. The current version is always available at <a href="https://dpo25.github.io/nordheim-privacy/" rel="noopener">dpo25.github.io/nordheim-privacy</a>.</p>
+    <h3>10. Contact</h3>
+    <p>Privacy questions: <a href="https://github.com/dpo25/nordheim-privacy/issues" rel="noopener">github.com/dpo25/nordheim-privacy/issues</a></p>
+  </section>
 
-<h2>Welche Daten verarbeitet die App?</h2>
-<p>Dein Spielstand und deine Einstellungen (z. B. Lautstärke, Grafikstufe) werden ausschließlich lokal auf deinem Gerät im privaten App-Speicher abgelegt. Diese Daten verlassen dein Gerät nicht und sind für uns nicht einsehbar. Wenn du die App deinstallierst oder ihre Daten löschst, werden sie vollständig entfernt.</p>
-
-<h2>Weitergabe an Dritte</h2>
-<p>Es findet keine Weitergabe von Daten an Dritte statt. Die App bindet keine Werbe-, Analyse- oder Social-Media-Dienste ein und verwendet keine Werbe-ID.</p>
-
-<h2>Berechtigungen</h2>
-<p>Die App fordert keine Berechtigungen für Standort, Kamera, Mikrofon, Kontakte oder Internetzugriff an.</p>
-
-<h2>Google Play</h2>
-<p>Beim Herunterladen über Google Play verarbeitet Google Daten nach seiner eigenen Datenschutzerklärung (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>). Darauf haben wir keinen Einfluss.</p>
-
-<h2>Kinder</h2>
-<p>Da keine personenbezogenen Daten erhoben werden, werden auch keine Daten von Kindern erhoben.</p>
-
-<h2>Deine Rechte</h2>
-<p>Da wir keine personenbezogenen Daten über dich verarbeiten, liegen bei uns keine Daten vor, die wir dir beauskunften, berichtigen oder löschen könnten. Bei Fragen kannst du uns jederzeit über den oben genannten Kontakt erreichen.</p>
-
-<h2>Änderungen</h2>
-<p>Sollte die App künftig Funktionen erhalten, die Daten verarbeiten (z. B. Online-Bestenlisten), wird diese Erklärung vorher aktualisiert.</p>
-
-<hr>
-
-<h1 lang="en">Privacy Policy – Nordheim – Wikingerdorf</h1>
-<div lang="en">
-<small>Last updated: December 6, 2026</small>
-<h2>Controller</h2>
-<p>CodingDPO (developer of the app “Nordheim – Wikingerdorf”, package <code>dev.nordheim.game</code>).<br>
-Contact: via an issue in this repository: <a href="https://github.com/dpo25/nordheim-privacy/issues">github.com/dpo25/nordheim-privacy/issues</a></p>
-<h2>Summary</h2>
-<p>Nordheim does <strong>not collect, store or transmit any personal data</strong>. The game contains no ads, no analytics or tracking, no accounts and no in-app purchases, and does not require an internet connection.</p>
-<h2>Data processed by the app</h2>
-<p>Your save game and settings (e.g. volume, graphics level) are stored only locally on your device in the app’s private storage. They never leave your device and we cannot access them. Uninstalling the app or clearing its data removes them completely.</p>
-<h2>Third parties</h2>
-<p>No data is shared with third parties. The app does not include advertising, analytics or social media services and does not use the advertising ID.</p>
-<h2>Permissions</h2>
-<p>The app does not request permissions for location, camera, microphone, contacts or internet access.</p>
-<h2>Google Play</h2>
-<p>When you download the app through Google Play, Google processes data under its own privacy policy (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>).</p>
-<h2>Children</h2>
-<p>As no personal data is collected, no data from children is collected either.</p>
-<h2>Changes</h2>
-<p>If future versions add features that process data (e.g. online leaderboards), this policy will be updated beforehand.</p>
-</div>
+  <footer>NORDHEIM · dev.nordheim.game</footer>
+</main>
 </body>
 </html>
